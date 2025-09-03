@@ -1,0 +1,68 @@
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      height: 10000px;
+    }
+
+    /* 1. Static */
+    .static-box {
+      position: static;
+      background-color: #f0f0f0;
+      padding: 10px;
+      margin: 10px;
+      border: 1px solid #ccc;
+    }
+
+    /* 2. Relative */
+    .relative-box {
+      position: relative;
+      top: 10px;
+      left: 20px;
+      background-color: #d4edda;
+      padding: 10px;
+      margin: 10px;
+      border: 1px solid #28a745;
+    }
+
+    /* 3. Absolute */
+    .absolute-container {
+      position: relative; /* مهم كمرجع */
+      height: 200px;
+      border: 2px dashed #007bff;
+      margin: 10px;
+      background-color: #e9f7fe;
+    }
+
+    .absolute-box {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: #cce5ff;
+      padding: 10px;
+      border: 1px solid #007bff;
+    }
+
+    /* 4. Fixed */
+    .fixed-box {
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      background-color: #fff3cd;
+      padding: 10px;
+      border: 1px solid #ffc107;
+      z-index: 999;
+    }
+
+    /* 5. Sticky */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      background-color: #f8d7da;
+      padding: 10px;
+      border: 1px solid #dc3545;
+    }
+
+    .content {
+      height: 1000px;
+      padding: 10px;
+    }
